@@ -10,11 +10,11 @@ def entrenar_mejorado():
     print("🦅 RE-ENTRENAMIENTO MEJORADO")
     print("=" * 70)
     
-    print("\n📥 Cargando modelo YOLOv8n...")
+    print("\n Cargando modelo YOLOv8n...")
     modelo = YOLO('yolov8n.pt')
-    print("   ✅ Modelo cargado\n")
+    print("    Modelo cargado\n")
     
-    print("🚀 INICIANDO ENTRENAMIENTO MEJORADO...")
+    print(" INICIANDO ENTRENAMIENTO MEJORADO...")
     print("   Configuración optimizada para mejor precisión")
     print("-" * 70)
     
