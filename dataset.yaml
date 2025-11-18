@@ -1,0 +1,8 @@
+# Dataset de Águilas para YOLO
+path: C:\Users\seyer\OneDrive\Escritorio\Desk\Maestria\Semestre 3\AI 2 parcial\Aguilas\dataset
+train: images/train
+val: images/val
+
+# Clases
+names:
+  0: aguila
